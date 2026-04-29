@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/last-mile-dispatch-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/last-mile-dispatch-core/src/host-plugin/index.ts"
+  }
+}
